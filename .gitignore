@@ -1,0 +1,12 @@
+# Databricks / bundle
+.databricks/
+.bundle/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Segredos (este projeto não usa chave, mas nunca versione isto)
+.env
+*.key
